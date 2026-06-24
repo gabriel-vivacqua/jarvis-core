@@ -1,0 +1,9 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-telegram-bot>=21.0
+openai-whisper>=20231117
+gtts>=2.5.1
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9

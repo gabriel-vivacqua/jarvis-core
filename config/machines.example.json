@@ -1,0 +1,16 @@
+{
+  "linux": {
+    "webhook": "https://SEU-NGROK.ngrok-free.app/jarvis",
+    "secret": "mesmo-valor-do-API_SECRET",
+    "host": "SEU-NGROK.ngrok-free.app",
+    "os": "linux",
+    "description": "PC Linux principal"
+  },
+  "windows": {
+    "webhook": "https://SEU-NGROK-WIN.ngrok-free.app/jarvis",
+    "secret": "mesmo-valor-do-API_SECRET",
+    "host": "SEU-NGROK-WIN.ngrok-free.app",
+    "os": "windows",
+    "description": "PC Windows"
+  }
+}

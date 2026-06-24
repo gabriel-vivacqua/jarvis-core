@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/memory.db
+data/credentials/
+*.egg-info/
+.DS_Store
+config/machines.json
+config/pc_default.json
